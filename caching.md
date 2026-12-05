@@ -52,3 +52,9 @@ You have joined a new project that is experiencing performance and scalability i
 ## Objective
 
 Understand how caching reduces database load, improves application response times, and helps applications handle more concurrent users.
+
+## References
+
+1. [Microsoft – Cache-Aside Pattern](https://learn.microsoft.com/en-us/azure/architecture/patterns/cache-aside)
+
+2. [Redis – Official Documentation](https://redis.io/docs/latest/)
