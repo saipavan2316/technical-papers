@@ -843,24 +843,6 @@ console.assert(double(4) === 8, "Expected 8");
 console.assert(double(0) === 0, "Should handle zero");
 ```
 
-## Quick revision checklist
-
-- [ ] Explain primitive and object data types.
-- [ ] Identify global, function, block, and lexical scope.
-- [ ] Explain `var`, `let`, `const`, and hoisting.
-- [ ] Identify truthy and falsy values.
-- [ ] Explain function declarations, expressions, and arrows.
-- [ ] Understand pass by value and object references.
-- [ ] Choose the right loop and array method.
-- [ ] Identify mutable and non-mutating methods.
-- [ ] Use string and object utility methods.
-- [ ] Use `try...catch` and throw `Error` objects.
-- [ ] Read error messages and stack traces.
-- [ ] Explain spread, template literals, defaults, destructuring, and closures.
-- [ ] Compare `===` with `==`, and `null` with `undefined`.
-- [ ] Use CommonJS modules.
-- [ ] Debug systematically.
-
 ## References
 
 - [MDN JavaScript Guide](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide)
